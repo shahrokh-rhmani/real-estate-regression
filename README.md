@@ -32,8 +32,8 @@
 <p dir="rtl" align="justify">با استفاده از مدل رگرسیون خطی، این پروژه به پیش‌بینی قیمت خانه‌ها در شهر نیو تایپِی تایوان پرداخته است. تحلیل انجام‌شده نشان می‌دهد که این مدل با بهره‌گیری از پنج ویژگی کلیدی، موفق به پیش‌بینی قیمت املاک با دقت ۶8.3٪ شده است.</p>
 <p dir="rtl" align="justify">بر اساس یافته‌ها، فاصله تا ایستگاه‌های مترو و تعداد فروشگاه‌های اطراف، مهم‌ترین عوامل تأثیرگذار بر قیمت‌گذاری املاک شناسایی شده‌اند. </p>
 
-<img src="" alt="" width="400"/>
-<img src="" alt="" width="400"/>
+<img src="https://github.com/shahrokh-rhmani/real-estate-regression/blob/main/doc/img/linear-regression/1.png" alt="" width="400"/>
+<img src="https://github.com/shahrokh-rhmani/real-estate-regression/blob/main/doc/img/linear-regression/2.png" alt="" width="400"/>
 
 # 3. nonlinear regression:
 
@@ -65,8 +65,8 @@
 | Polynomial Regression | -1.7318  | 21.41 | 7.78 | چهارم  |
 
 
-<img src="" alt="" width="400"/>
-<img src="" alt="" width="400"/>
+<img src="https://github.com/shahrokh-rhmani/real-estate-regression/blob/main/doc/img/nonlinear-regression/1.png" alt="" width="400"/>
+<img src="https://github.com/shahrokh-rhmani/real-estate-regression/blob/main/doc/img/nonlinear-regression/2.png" alt="" width="400"/>
 
 # <p dir="rtl" align="justify">4. نتیجه‌گیری نهایی:</p>
 
