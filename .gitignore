@@ -113,7 +113,7 @@ dmypy.json
 *.hdf5
 
 # Visualization outputs
-*.png
+
 *.jpg
 *.jpeg
 *.pdf
